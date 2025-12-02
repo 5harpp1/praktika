@@ -1,0 +1,43 @@
+.email-sender {
+  display: flex;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.email-sender input[type="email"] {
+  flex-grow: 1;
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.email-sender input[type="email"]:focus {
+  border-color: #48bb78;
+}
+
+.email-sender button {
+  background-color: #48bb78;
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.email-sender button:hover {
+  background-color: #38a169;
+}
+
+.status {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #2f855a;
+  font-weight: 600;
+  user-select: none;
+}
